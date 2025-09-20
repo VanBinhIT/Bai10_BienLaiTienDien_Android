@@ -1,0 +1,51 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent" android:layout_height="match_parent">
+
+    <LinearLayout
+        android:orientation="vertical" android:padding="16dp"
+        android:layout_width="match_parent" android:layout_height="wrap_content">
+
+        <TextView android:layout_width="match_parent" android:layout_height="wrap_content"
+            android:text="Nhập biên lai tiền điện" android:textStyle="bold" android:textSize="16sp"/>
+
+        <EditText android:id="@+id/edtHoTen103"
+            android:layout_width="match_parent" android:layout_height="wrap_content"
+            android:hint="Họ tên chủ hộ"/>
+
+        <EditText android:id="@+id/edtSoNha103"
+            android:layout_width="match_parent" android:layout_height="wrap_content"
+            android:hint="Số nhà"/>
+
+        <EditText android:id="@+id/edtMaCongTo103"
+            android:layout_width="match_parent" android:layout_height="wrap_content"
+            android:hint="Mã công tơ"/>
+
+        <EditText android:id="@+id/edtChiSoCu103"
+            android:layout_width="match_parent" android:layout_height="wrap_content"
+            android:hint="Chỉ số cũ" android:inputType="number"/>
+
+        <EditText android:id="@+id/edtChiSoMoi103"
+            android:layout_width="match_parent" android:layout_height="wrap_content"
+            android:hint="Chỉ số mới" android:inputType="number"/>
+
+        <Button android:id="@+id/btnThem103"
+            android:layout_width="match_parent" android:layout_height="wrap_content"
+            android:text="Thêm biên lai"/>
+
+        <View android:layout_width="match_parent" android:layout_height="12dp"/>
+
+        <Button android:id="@+id/btnAll103"
+            android:layout_width="match_parent" android:layout_height="wrap_content"
+            android:text="Hiển thị tất cả biên lai"/>
+
+        <TextView android:id="@+id/tvTieuDe103"
+            android:layout_width="match_parent" android:layout_height="wrap_content"
+            android:paddingTop="8dp" android:text="Danh sách"/>
+
+        <ListView
+            android:id="@+id/lvBienLai103"
+            android:layout_width="match_parent" android:layout_height="320dp"
+            android:dividerHeight="8dp"/>
+    </LinearLayout>
+</ScrollView>
